@@ -14,7 +14,7 @@ The application provides general healthcare education and wellness information i
 [Open CareGuide AI](https://careguide-ai-8asnm59v5r4ikuo92q9obs.streamlit.app/)
 ## 📸 Application Preview
 
-![CareGuide AI Screenshot](screenshots/careguide-ai.png)
+screenshots/careguide-ai.png
 
 ## 📌 GitHub Repository
 
