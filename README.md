@@ -15,7 +15,7 @@ The application provides general healthcare education and wellness information i
 
 ## 📸 Application Preview
 
-![CareGuide AI Application Preview](screenshots/careguide-ai.png)
+![CareGuide AI Application Preview](careguide-ai.png)
 
 ## 📌 GitHub Repository
 
